@@ -1,0 +1,11 @@
+ul{
+  background-color :#33CAB8;
+padding:20px ;
+border-radius:15px;
+}
+li:hover {color: #7CF1E3;
+}
+li{list-style-type:symbols();
+ margin-bottom: 20px; 
+}
+  

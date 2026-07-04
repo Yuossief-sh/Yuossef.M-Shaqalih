@@ -1,0 +1,11 @@
+ol {
+    background-color: #A3C3CDF5;
+    border-radius: 30px;
+    font-size: 22px;
+    margin-bottom: 5px;
+    line-height: 2;
+    padding: 25px 35px;
+    box-shadow: 0 4px 10px #42445A;
+    width: 80%;
+    margin: 20px auto;
+}

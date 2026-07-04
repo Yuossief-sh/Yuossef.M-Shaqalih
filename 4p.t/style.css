@@ -1,0 +1,41 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-image:#A977E3;
+}
+ul{
+  width:250px;
+  margin:45px auto;
+  padding:0;
+}
+li{
+   list-style:none;
+   margin:60px 0;
+}
+a{
+  display:block ;
+  text-decoration:none;
+  background-color:#2D2970;
+  color:White;
+  font-size:40px;
+  border-radius:10px;
+  text-align:center;
+  font-size:25px;
+  padding:20px;
+}
+:hover a{
+  background-color:#8784B9;
+
+}
+  #clas:hover{
+    background-color :red;
+  }
+  #class:hover{
+    background-color:#DD37D1;
+  }
+  #classs:hover{
+    background-color:#9D999D;
+    
+  }
+    
+    
+  

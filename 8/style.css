@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #5C758A, #70D5DA);
+    font-family: Arial;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+} 
+
+img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover; /* أضفتها لك لكي لا تتمايل الصورة عند التكبير */
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* تعديل الظل ليكون واضحاً وجميلاً */
+    transition: 0.5s;
+}
+
+img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #81C6AE; /* استبدلت الإطار بوهج ملون لأنه يبدو أجمل مع الصورة الدائرية */
+}
+
+h1 {
+    color: white;
+    font-size: 40px;
+    text-shadow: 2px 2px 8px black;
+    margin: 0 0 10px 0;
+    font-family:'Courier New',Courier,monospace;
+    letter-spacing:2px;
+}
+
+p {
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+       font-size:18px;
+       font-weight:bold;
+       white-space: nowrap;
+       overflow:hiddan;
+       border-right:3px solid #446757;
+       margin:10px auto 25px auto;
+       animation: 
+        typing 3.5s steps(30,end) forwards,
+        blink 0.75s step-end infinite;
+       
+}
+
+/* تنسيق الرابط لكي يتوسط الشاشة معهم */
+a {
+    color: white;
+    margin-bottom: 15px;
+    text-decoration:none;
+}
+a:hover{
+        text-decoration:underline;
+        color:#244142;
+}
+
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin: 10px;
+    width: 250px; /* تحديد عرض ثابت ليتناسق مع الزر والصورة */
+}
+ 
+input:focus {
+    outline: none;
+    box-shadow: 0 0 15px #70D5DA;
+    border:1px solid #33684F;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #327DE5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s; /* إضافة حرف s لتفعيل الحركة السلسة */
+    width: 250px; /* تحديد نفس عرض حقل الإدخال ليصبح التصميم متناسقاً */
+}
+
+button:hover {
+    background: #1a1a1a;
+    transform:scale(1.05); 
+    box-shadow:0 0 20px #327DE5    
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 290px; } 
+}
+
+@keyframes blink {
+    from, to { border-color: transparent; }
+    50% { border-color: #00ff88; }
+}

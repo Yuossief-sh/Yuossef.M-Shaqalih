@@ -1,0 +1,17 @@
+img{
+    width:100%;
+    max-width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:22px;
+    box-shadow:0 4px 15px #555A5F 
+}
+img:hover{
+          border:4px solid #2F4764  #3E454E;
+          transform:scale(1.05);
+          transition:0.3s;
+          cursor:pointer;
+}
+#15{width:50px;
+    border-radius:100px;
+}
